@@ -1,0 +1,2 @@
+1;Pachito;CC;27062004;Celular;3003003333;pachito@gmail.com;cll 88 #33 - 33;Petición;2026-11-30;Página web;Más horarios los sábados;Sería bueno que atendieran también los sábados en la tarde;Perro;Campus Medellín - Ciudad Universitaria;2026-11-30 17:36;2026-12-30;En proceso;
+2;Jorge Ramírez;CE;456789;Corporativo;3151112233;jorge.ramirez@empresa.com;;Petición;2026-11-25;Teléfono;Copia de historia clínica;Necesito una copia de la historia clínica de mi gato para un viaje;Gato;Campus Medellín - Sede de Posgrado;2026-11-30 18:24;2026-12-30;Registrada;

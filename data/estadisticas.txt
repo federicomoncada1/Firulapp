@@ -1,0 +1,63 @@
+======================================================================
+ESTADÍSTICAS DE PQRS - FIRULAPP (MEPEGA)
+Fecha del reporte: 2026-11-30 18:29
+Total de PQRS registradas: 6
+======================================================================
+ESTADÍSTICA OBLIGATORIA
+Promedio de días que toma dar respuesta a una PQRS:
+   0 día(s), calculado con 1 PQRS solucionada(s).
+======================================================================
+ESTADÍSTICAS QUE PIDE MEPEGA
+
+A. Cantidad de PQRS por tipo de solicitud:
+   Petición...................................... 2  (33.3%)
+   Queja......................................... 1  (16.7%)
+   Reclamo....................................... 2  (33.3%)
+   Sugerencia.................................... 1  (16.7%)
+
+B. Cantidad de PQRS para perros y gatos:
+   Perro......................................... 3  (50.0%)
+   Gato.......................................... 3  (50.0%)
+
+C. PQRS más antigua(s) sin solucionar:
+   - PET-0001 | Pachito | En proceso | vence 2026-12-30 (le quedan 30 día(s))
+   - PET-0002 | Jorge Ramírez | Registrada | vence 2026-12-30 (le quedan 30 día(s))
+   - QUE-0001 | Laura Gómez Ríos | En proceso | vence 2026-12-30 (le quedan 30 día(s))
+   - REC-0002 | Valentina Ruiz | Registrada | vence 2026-12-30 (le quedan 30 día(s))
+   - SUG-0001 | Ana María Torres | Registrada | vence 2026-12-30 (le quedan 30 día(s))
+
+D. PQRS a punto de vencer (5 días o menos):
+   No hay ninguna.
+======================================================================
+ESTADÍSTICAS ADICIONALES
+
+1. PQRS vencidas sin respuesta:
+   No hay ninguna.
+
+2. Cantidad de PQRS por canal de recepción:
+   Presencial.................................... 1  (16.7%)
+   Correo electrónico............................ 1  (16.7%)
+   Página web.................................... 2  (33.3%)
+   Teléfono...................................... 1  (16.7%)
+   Redes sociales................................ 1  (16.7%)
+   Otro.......................................... 0  (0.0%)
+
+3. Cantidad de PQRS por campus:
+   Campus Medellín - Ciudad Universitaria........ 2  (33.3%)
+   Campus Medellín - Ciudadela Robledo........... 2  (33.3%)
+   Campus en el Área de la salud................. 1  (16.7%)
+   Campus Medellín - Sede de Posgrado............ 1  (16.7%)
+   Campus Medellín - Edificio San Ignacio........ 0  (0.0%)
+   Campus Medellín - Antigua Escuela de Derecho.. 0  (0.0%)
+   Campus Medellín - Edificio Antioquia.......... 0  (0.0%)
+   Campus Medellín - Casas Patrimoniales......... 0  (0.0%)
+   Campus Medellín - Edificio de Extensión....... 0  (0.0%)
+
+4. Cantidad de PQRS por estado:
+   Registrada.................................... 3  (50.0%)
+   En proceso.................................... 2  (33.3%)
+   Solucionada................................... 1  (16.7%)
+
+5. Porcentaje de PQRS respondidas a tiempo (dentro de los 30 días):
+   1 de 1 solucionada(s) (100.0%)
+======================================================================
